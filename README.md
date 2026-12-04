@@ -32,7 +32,9 @@ A secure, flexible, terminal-based password generator built with Python's standa
 - 📦 No third-party Python dependencies
 
 ## Motivation
-## Quick start
+## Quick Starts
+## Usage
+## Contributing
 
 ## 🖥️ Interface
 
