@@ -31,6 +31,8 @@ A secure, flexible, terminal-based password generator built with Python's standa
 - 🤖 GitHub Actions CI
 - 📦 No third-party Python dependencies
 
+## Motivation
+
 ## 🖥️ Interface
 
 ```text
